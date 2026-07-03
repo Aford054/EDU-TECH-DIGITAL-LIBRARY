@@ -1,0 +1,64 @@
+/* Reset and overall mobile page setup */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #121212;
+    color: #ffffff;
+    margin: 0;
+    padding: 15px;
+}
+
+header h1 {
+    text-align: center;
+    font-size: 24px;
+    color: #00ffcc;
+    margin-top: 10px;
+    margin-bottom: 25px;
+}
+
+/* Vertical list container */
+.library-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px; /* Adds space between each book */
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Clickable vertical row item */
+.book-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1e1e1e;
+    border: 1px solid #2a2a2a;
+    border-radius: 8px;
+    padding: 15px;
+    text-decoration: none; /* Removes link underline */
+    color: inherit;
+    transition: background-color 0.2s;
+}
+
+/* Makes it visually react when you tap it on a phone */
+.book-row:active {
+    background-color: #2a2a2a;
+    border-color: #00ffcc;
+}
+
+.book-info h3 {
+    margin: 0 0 4px 0;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.book-info p {
+    margin: 0;
+    font-size: 13px;
+    color: #888888;
+}
+
+/* Small visual indicator on the right side */
+.arrow {
+    color: #00ffcc;
+    font-size: 16px;
+    padding-left: 10px;
+}
